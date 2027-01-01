@@ -1,6 +1,6 @@
 /* Virada Concursos: Google Analytics 4 só depois do consentimento (LGPD). */
 (function(){
-  var GA_ID = "G-XXXXXXXXXX", KEY = "vc_consent_v1";
+  var GA_ID = "G-FJY70WZ2PJ", KEY = "vc_consent_v1";
   function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
   function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
   var booted=false;
