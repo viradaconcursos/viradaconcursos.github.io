@@ -463,4 +463,5 @@ renderHome();
   window.renderLibrary=renderLibrary=function(){_lib();document.querySelectorAll('#lessonList .lesson').forEach(el=>{const t=el.querySelector('h3');const l=L.find(x=>t&&x.title===t.textContent);if(l&&l.locked&&!el.querySelector('.badge.lock'))el.insertAdjacentHTML('afterbegin','<span class="badge lock">🔒 Curso completo</span> ')})};
   window.addEventListener('load',()=>setTimeout(()=>openLesson(L.find(l=>!l.locked).id),300));
 })();
-</script></body></html>
+</script><script src="/como-funciona.js" defer></script>
+</body></html>
